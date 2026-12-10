@@ -3,11 +3,11 @@ class NsolidLithium < Formula
   homepage "https://nodesource.com/products/nsolid"
 
   if Hardware::CPU.intel?
-    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/26.13.1-ns6.3.10/artifacts/binaries/nsolid-v6.3.10-lithium-darwin-x64.tar.gz"
-    sha256 "b6e2e39d91ec39040897db6a8c768a74dc9a5bc8757eec84d18c38edf406c568"
+    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/26.15.0-ns6.3.11/artifacts/binaries/nsolid-v6.3.11-lithium-darwin-x64.tar.gz"
+    sha256 "8cddae78ac09652ab4be432b2ab65e2a6f0e42aec8446c7d2c4ca57c260b8a64"
   elsif Hardware::CPU.arm?
-    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/26.13.1-ns6.3.10/artifacts/binaries/nsolid-v6.3.10-lithium-darwin-arm64.tar.gz"
-    sha256 "bbe335aaf2ac32d47b2b3ee0dbffe299efce12981270dc8f53e00dc7f13a109e"
+    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/26.15.0-ns6.3.11/artifacts/binaries/nsolid-v6.3.11-lithium-darwin-arm64.tar.gz"
+    sha256 "ac6c65592a61bdb81d235a4e871014f2c064914fe8845ed8cb474123281472d6"
   end
 
   conflicts_with "node", because: "N|Solid replaces NodeJS"
