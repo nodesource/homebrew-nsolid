@@ -3,11 +3,11 @@ class NsolidJod < Formula
   homepage "https://nodesource.com/products/nsolid"
 
   if Hardware::CPU.intel?
-    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/22.24.0-ns6.3.11/artifacts/binaries/nsolid-v6.3.11-jod-darwin-x64.tar.gz"
-    sha256 "cb0016ffeb3ec2f1868ad3d759992e35b967213f2a8a117f4ef42180127e9b2d"
+    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/22.24.0-ns6.3.12/artifacts/binaries/nsolid-v6.3.12-jod-darwin-x64.tar.gz"
+    sha256 "ece446c795bc026e3d8641ad352e542fd9e6abcbcf66b4e9844700d851d26faf"
   elsif Hardware::CPU.arm?
-    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/22.24.0-ns6.3.11/artifacts/binaries/nsolid-v6.3.11-jod-darwin-arm64.tar.gz"
-    sha256 "e17e6dfa9074ceedb08b50dac10f798fb956ad2ee68a190fd67add43212c698b"
+    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/22.24.0-ns6.3.12/artifacts/binaries/nsolid-v6.3.12-jod-darwin-arm64.tar.gz"
+    sha256 "5c3c7d96d34062e3eb0cefd05ef696a5efb440d0db78ed7e6a1517baae2b2e25"
   end
 
   conflicts_with "node", because: "N|Solid replaces NodeJS"
