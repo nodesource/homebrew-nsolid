@@ -3,11 +3,11 @@ class NsolidKrypton < Formula
   homepage "https://nodesource.com/products/nsolid"
 
   if Hardware::CPU.intel?
-    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/24.24.0-ns6.3.11/artifacts/binaries/nsolid-v6.3.11-krypton-darwin-x64.tar.gz"
-    sha256 "50293cb2b658fff9bcbbdeacab1c0fc0c437b3f7a23106d44fff79ec6507ce5a"
+    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/24.24.0-ns6.3.12/artifacts/binaries/nsolid-v6.3.12-krypton-darwin-x64.tar.gz"
+    sha256 "d9b613d53d1d3ff8b66b08f14304a015aebeebe6c9c07cc6a48c06307ef46c78"
   elsif Hardware::CPU.arm?
-    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/24.24.0-ns6.3.11/artifacts/binaries/nsolid-v6.3.11-krypton-darwin-arm64.tar.gz"
-    sha256 "46248de724b27ef91068e18a6b5421af0034df8ffb5296efaa12afe061c38807"
+    url "https://s3-us-west-2.amazonaws.com/nodesource-public-downloads/24.24.0-ns6.3.12/artifacts/binaries/nsolid-v6.3.12-krypton-darwin-arm64.tar.gz"
+    sha256 "ede23f25f9a3e49c6408fd88f4385b4cedc92ce08ba339f4fcf3fea91bb4d073"
   end
 
   conflicts_with "node", because: "N|Solid replaces NodeJS"
